@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed projects</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section class="projects" aria-labelledby="projects-title" aria-roledescription="carousel">
+            <div class="projects__container">
+                <nav class="projects__nav" aria-label="Select a project">
+                    <a class="projects__link projects__link--active" href="#admiral" data-slide="0" aria-current="true">Rostov-on-Don, Admiral</a>
+                    <a class="projects__link" href="#sochi" data-slide="1">Sochi Thieves</a>
+                    <a class="projects__link" href="#patriotic" data-slide="2">Rostov-on-Don Patriotic</a>
+                </nav>
+
+                <div class="projects__content">
+                    <div class="projects__info">
+                        <h1 class="projects__title" id="projects-title">
+                            <img src="assets/images/completed-projects.svg" alt="Completed projects" width="152" height="57">
+                        </h1>
+                        <p class="projects__description">Only a small part of the work performed by our company is presented on the site. For 14 years on in the construction market we have made happy more than 1000 families</p>
+
+                        <dl class="projects__details" aria-live="polite" aria-atomic="true">
+                            <div class="projects__detail">
+                                <dt>City:</dt>
+                                <dd><span id="city">Rostov-on-Don</span><br><span id="district">LCD admiral</span></dd>
+                            </div>
+                            <div class="projects__detail">
+                                <dt>Apartment area:</dt>
+                                <dd id="area">81 m2</dd>
+                            </div>
+                            <div class="projects__detail">
+                                <dt>Repair time:</dt>
+                                <dd id="time">3.5 months</dd>
+                            </div>
+                            <div class="projects__detail">
+                                <dt>Repair cost:</dt>
+                                <dd id="cost">Upon request</dd>
+                            </div>
+                        </dl>
+
+                        <div class="projects__controls" aria-label="Carousel controls">
+                            <button class="projects__arrow" type="button" id="previous" aria-label="Previous project">
+                                <svg viewBox="0 0 42 14" width="42" height="14" aria-hidden="true">
+                                    <path d="M7 1L1 7l6 6M1 7h40" fill="none" stroke="currentColor" stroke-width="1.25"/>
+                                </svg>
+                            </button>
+                            <div class="projects__dots" aria-label="Choose a slide">
+                                <button class="projects__dot projects__dot--active" type="button" data-slide="0" aria-label="Project 1: Rostov-on-Don, Admiral" aria-current="true"></button>
+                                <button class="projects__dot" type="button" data-slide="1" aria-label="Project 2: Sochi Thieves"></button>
+                                <button class="projects__dot" type="button" data-slide="2" aria-label="Project 3: Rostov-on-Don Patriotic"></button>
+                            </div>
+                            <button class="projects__arrow" type="button" id="next" aria-label="Next project">
+                                <svg viewBox="0 0 42 14" width="42" height="14" aria-hidden="true">
+                                    <path d="M35 1l6 6-6 6M1 7h40" fill="none" stroke="currentColor" stroke-width="1.25"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="projects__photo">
+                        <img id="project-image" src="assets/images/admiral.png" alt="Living room in Rostov-on-Don, Admiral" width="679" height="482">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
